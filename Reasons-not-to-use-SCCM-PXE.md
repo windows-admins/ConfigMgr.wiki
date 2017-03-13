@@ -34,3 +34,6 @@ Below are a number of reasons why you shouldn't use SCCM PXE.
 
 ######ebag333 Jun 7, 2016 08:33
 >one reason why I hate PXE boot, you can't stop it from rebooting if it can't find a TS
+
+######fmtesla [1:09 PM] 
+>Will opening this crash my PC because you have about a billion reasons to hate it?
