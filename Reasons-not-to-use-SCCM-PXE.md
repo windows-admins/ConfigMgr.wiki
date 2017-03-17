@@ -37,3 +37,8 @@ Below are a number of reasons why you shouldn't use SCCM PXE.
 
 ######fmtesla [1:09 PM] 
 >Will opening this crash my PC because you have about a billion reasons to hate it?
+
+######config_this [10:45 AM] 
+I cannot look at the logs  
+F8 doesn't suspend the reboot
+It just reboots
