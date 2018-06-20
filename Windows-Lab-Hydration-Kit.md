@@ -1,5 +1,7 @@
 ## Current URL
+https://www.microsoft.com/en-us/itpro/m365-powered-device-lab-kit
 https://www.microsoft.com/en-us/evalcenter/evaluate-microsoft-365-powered-device-lab-kit
+Note: Links above do not seem to work at this point in time.  This will be updated if the new link can be found.
 
 ## Cheat sheet notes to the Lab
 * You don't have to import everything.  Rename the folders and they won't get imported.  There will be an error in Setup.exe as it tries to import it, this can safely be ignored.
