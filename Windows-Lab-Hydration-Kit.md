@@ -1,12 +1,17 @@
+Note: Links below do not seem to work in Chrome at this point in time.  Use Internet Explorer or Edge to download.
 ## Current URL
 https://www.microsoft.com/en-us/itpro/m365-powered-device-lab-kit
 https://www.microsoft.com/en-us/evalcenter/evaluate-microsoft-365-powered-device-lab-kit
-Note: Links above do not seem to work at this point in time.  This will be updated if the new link can be found.
+
+Alternate Lab:
+http://aka.ms/PublicHydration
+
+Note: This lab isn't recommended as it uses the older methodology of building the lab via MDT.)
 
 ## Cheat sheet notes to the Lab
 * You don't have to import everything.  Rename the folders and they won't get imported.  There will be an error in Setup.exe as it tries to import it, this can safely be ignored.
 
-* If you have less than 8 cores the CM1 server import will fail.  Browse to the `HYD-CM1` folder, search for `*.xml`, you will get two results.  Edit both files in the same fashion: search for `processors` and change the line directly below this to a smaller number.  The original line reads: `<count type="integer">8</count>`
+* (This seems to be resolved in newer versions) If you have less than 8 cores the CM1 server import will fail.  Browse to the `HYD-CM1` folder, search for `*.xml`, you will get two results.  Edit both files in the same fashion: search for `processors` and change the line directly below this to a smaller number.  The original line reads: `<count type="integer">8</count>`
 
 * Proper sizing of the VMs is important.  I use 2 processors on CM1, everything else gets 1 processor.  CM1 gets 3 GB of RAM, everything else gets 1 GB.  If being sized for a larger test environment, those numbers will need to go up.  Also you may need to bump those numbers up while testing (2 processors for the clients while re-imaging them, for example).  I also turn off dynamic memory.
 
