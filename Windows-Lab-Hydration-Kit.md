@@ -5,7 +5,6 @@ https://www.microsoft.com/en-us/evalcenter/evaluate-microsoft-365-powered-device
 
 Alternate Lab:
 http://aka.ms/PublicHydration
-
 Note: This lab isn't recommended as it uses the older methodology of building the lab via MDT.)
 
 ## Cheat sheet notes to the Lab
