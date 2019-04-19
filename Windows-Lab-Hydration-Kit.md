@@ -1,7 +1,6 @@
 Note: Links below do not seem to work in Chrome at this point in time.  Use Internet Explorer or Edge to download.
 ## Current URL
-https://www.microsoft.com/en-us/itpro/m365-powered-device-lab-kit
-https://www.microsoft.com/en-us/evalcenter/evaluate-microsoft-365-powered-device-lab-kit
+https://docs.microsoft.com/en-us/microsoft-365/enterprise/modern-desktop-deployment-and-management-lab
 
 Alternate Lab:
 http://aka.ms/PublicHydration
