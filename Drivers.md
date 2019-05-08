@@ -18,7 +18,7 @@ Here's a quick pro/con list for the two approaches:
 * Can be scaled to be more responsive and dynamic (open ended auto apply) or more controlled by selecting specific categories.  If the categories match your driver packages, the end functionality is essentially identical.
 * Can catch models that are not known/expected/supported in the environment by using an open auto apply.
 * Can catch drivers from the vendor supplied packages that are missing or intentionally left out (thanks Lenovo!).
-* Quicker and easier to add missing drivers or disabling a bad driver as the driver package does not need to be re-distributed.
+* Quicker and easier to add missing drivers or disabling a bad driver as the driver package does not need to be re-distributed.  (Note: Content still needs to be on the Distribution Point, it just doesn't care how it got there and there's no need to redistribute packages if the driver is already there.)
 * For single vendor environments it's often very viable to have a single open auto apply, limit them by family, or even desktop vs laptop.  This reduces TS size and complexity and makes management drastically easier.
 ### Cons
 * Drivers that are not found by PnP or are not currently connected won't be installed.  Mitigate this by using a driver package with all your docks/dongles/USB/etc drivers.  It is good practice to do this regardless if you are using Auto Apply or Driver Packages.
