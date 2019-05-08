@@ -22,19 +22,20 @@ Here's a quick pro/con list for the two approaches:
 * For single vendor environments it's often very viable to have a single open auto apply, limit them by family, or even desktop vs laptop.  This reduces TS size and complexity and makes management drastically easier.
 ### Cons
 * Drivers that are not found by PnP or are not currently connected won't be installed.  Mitigate this by using a driver package with all your docks/dongles/USB/etc drivers.  It is good practice to do this regardless if you are using Auto Apply or Driver Packages.
-* Open Auto Apply (not category limited) can apply a driver that doesn't play well with the hardware.  HP drivers/hardware is often incompatible with Dell/Lenovo (going in both directions).
+* Open Auto Apply (not category limited) can apply a driver that doesn't play well with the hardware.  HP drivers/hardware is often incompatible with Dell/Lenovo (going in both directions).  If running a mixed environment, it is recommended to put some limitations in place to prevent drivers from being cross installed between vendors.  (YMMV. Dell and Lenovo for example generally play nice.)
 * Does not work for offline media. ( :protip: don't use offline media. )
 
 ## Apply Driver Package
 ### Pros
 * All drivers in the package are stored locally, which can be useful for devices that are not plugged in when OSD occurs.
-* Arguably slightly easier to build and understand, this is largely mitigated by using a tool to automate the import and creation of drivers.
+* Arguably slightly easier to build and understand, this is largely mitigated by using a tool to automate the import and creation of drivers, packages, and categories.
 * Works for offline media. ( :protip: don't use offline media. )
 ### Cons
 * Uses more disk space on the endpoint.
 * Increases imaging time as more files have to be downloaded and then injected.
 * Disabling a driver in the driver database doesn't do anything. At all. Sorry-not-sorry for all the times that you used driver packages and disabled a driver to "fix" the issue you were having.
 * Any changes to the Driver Package requires that it be re-distributed out in order for changes to take effect.
+* Apply Driver Package step in the task sequence takes a _LOT_ longer to load than Auto Apply.  (Don't ask me why, it shouldn't, it's just pointing to a package.)  This is incredibly painful if you have to change a large number of steps, and is exponentially more painful as your connection to the primary from the console gets slower/worse.
 
 ## Best Practices
 While selecting Apply Driver Packages vs Auto Apply is not a hill you should choose to die on, given a preference Auto Apply will provide for a better experience to the techs (faster imaging time) and better experience to the end user (not eating up disk space).  If more granular control is desired (as it often is) then using individual steps gated by WMI or TSVars and categories fills this need nicely.
