@@ -40,7 +40,7 @@ Here's a quick pro/con list for the two approaches:
 ## Best Practices
 While selecting Apply Driver Packages vs Auto Apply is not a hill you should choose to die on, given a preference Auto Apply will provide for a better experience to the techs (faster imaging time) and better experience to the end user (not eating up disk space).  If more granular control is desired (as it often is) then using individual steps gated by WMI or TSVars and categories fills this need nicely.
 
-Regardless of the solutions is chosen for the "main" part of the driver installation (individual models), a few steps should always be included which will reduce issues, missing drivers, and provide a better end user experience.
+Regardless of the solutions is chosen for the "main" part of the driver installation (individual models), a few steps should always be included which will reduce issues, reduce missing drivers, and provide a better tech and end user experience.
 
 ### Driver Package for Docks, Dongles, and Other Oddball Devices
 Often docks, dongles, USB devices, network printers (or just printers in general), and similar devices are not present when OSD happens.  These are also often not present in the vendor supplied driver package.  It is recommended that these be collated into a single driver package and this package be installed on every device (regardless of manufacturer or laptop vs desktop).  This ensures that an end users will always have support for these devices, even if they take their HP laptop and sit down at Janice's desk to use her Dell dock, or if a clever user decides to use a dock to add additional monitors to their desktop.
