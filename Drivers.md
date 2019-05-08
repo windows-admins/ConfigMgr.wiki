@@ -8,6 +8,8 @@
 ## Background Information
 There is a lot of misinformation between Driver Packages and Auto Apply.  You often hear the term "wild west" or "uncontrolled" used in reference to Auto Apply and "full control" in regards to Driver Packages.  The truth is that both function very similarly, it is mostly a question of when the driver filtering happens.  The driver selection in both scenarios is essentially the same.  Using Auto Apply does not reduce any control you have, nor does Driver Packages give you any more control.  With both methods you are fully at the mercy of the Windows driver selection logic, the only way to gain control would be to roll your own driver selection functionality and then individually inject drivers one at a time.  While the bulk of the steps ideally are one or the other, the optimal solution is to use both as each one has strengths and weaknesses.
 
+To address the key difference, when driver selection happens, for Auto Apply driver selection happens at that front, meaning it only downloads and applies the drivers you need (note that you _can_ instruct Auto Apply to download all applicable drivers, in which case it would function much more closely to Driver Packages).  Auto Apply downloads and injects all drivers in the package into the driver repository, then during Windows setup drivers are selected and installed.  In both scenarios, drivers aren't actually installed until Windows setup runs and actually installs the drivers.  So it really comes down to when the filtering happens, before drivers are injected into the repository or after they are injected (but still before they're installed).
+
 Here's a quick pro/con list for the two approaches:
 
 ## Auto Apply Drivers
