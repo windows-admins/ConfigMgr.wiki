@@ -1,5 +1,7 @@
-# Build and Capture Workflow
+# :protip:
+Don't do build and captures.  They don't work 100% perfectly and there's lots of stray artifacts left behind.  They also are incompatible with modern management (Windows native upgrade in place will not use a captured WIM).
 
+# Build and Capture Workflow
 Below are the steps for generating a new build, and capturing it.  This workflow is to be used any time there is a new base image, or changes need to be made.
 
 It is recommended to keep the build and capture process as simple as possible, keeping application deployments in the production task sequence, and customization handled via DCM\GPP\GPO.
