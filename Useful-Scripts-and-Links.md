@@ -1,0 +1,1 @@
+* [https://github.com/paulwetter/DocumentConfigMgrCB](https://github.com/paulwetter/DocumentConfigMgrCB) - Generates a nice report of your entire ConfigMgr Environment.
